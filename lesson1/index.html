@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141b18">
+    <title>A New Year's Walk and a Tatamisé Home | Japanese Reading</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #e5e9e3;
+        --muted: #a4b0a7;
+        --paper: #1f2925;
+        --canvas: #141b18;
+        --line: #35433c;
+        --accent: #e18a72;
+        --green: #a3c4a8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--canvas);
+        color: var(--ink);
+        font-family: "Iowan Old Style", "Palatino Linotype", "Yu Mincho",
+          "Hiragino Mincho ProN", serif;
+        line-height: 1.8;
+      }
+
+      .page {
+        width: min(1120px, calc(100% - 40px));
+        margin: 0 auto;
+        padding: 64px 0 80px;
+      }
+
+      header {
+        max-width: 760px;
+        margin: 0 auto 44px;
+        text-align: center;
+      }
+
+      .eyebrow {
+        margin: 0 0 12px;
+        color: var(--accent);
+        font: 700 0.75rem/1.4 system-ui, sans-serif;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 3.35rem);
+        font-weight: 500;
+        line-height: 1.35;
+      }
+
+      .subtitle {
+        margin: 8px 0 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+        font-style: italic;
+      }
+
+      .home-action {
+        margin-top: 36px;
+        text-align: center;
+      }
+
+      .home-button {
+        display: inline-block;
+        padding: 11px 28px;
+        border: 1px solid var(--green);
+        border-radius: 999px;
+        background: var(--green);
+        color: #141b18;
+        font: 700 0.9rem/1.4 system-ui, sans-serif;
+        text-decoration: none;
+        transition: background-color 160ms ease, color 160ms ease;
+      }
+
+      .home-button:hover,
+      .home-button:focus-visible {
+        background: transparent;
+        color: var(--green);
+      }
+
+      .column-headings,
+      .passage {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .column-headings {
+        position: sticky;
+        z-index: 1;
+        top: 0;
+        border: 1px solid var(--line);
+        border-bottom: 0;
+        border-radius: 14px 14px 0 0;
+        background: var(--paper);
+      }
+
+      .column-headings h2 {
+        margin: 0;
+        padding: 14px 28px;
+        color: var(--green);
+        font: 700 0.75rem/1.4 system-ui, sans-serif;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .column-headings h2 + h2 {
+        border-left: 1px solid var(--line);
+      }
+
+      .passage {
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-bottom: 0;
+        background: var(--paper);
+      }
+
+      .passage:last-child {
+        border-bottom: 1px solid var(--line);
+        border-radius: 0 0 14px 14px;
+      }
+
+      .passage p {
+        margin: 0;
+        padding: 25px 28px;
+        font-size: 1.08rem;
+      }
+
+      .passage p:first-child {
+        font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+        line-height: 2;
+      }
+
+      .passage p + p {
+        border-left: 1px solid var(--line);
+        color: #bdc9c1;
+      }
+
+      @media (max-width: 700px) {
+        .page {
+          width: min(100% - 24px, 560px);
+          padding: 40px 0 48px;
+        }
+
+        header {
+          margin-bottom: 30px;
+        }
+
+        .column-headings {
+          display: grid;
+        }
+
+        .column-headings h2 {
+          padding: 10px 12px;
+          font-size: 0.62rem;
+        }
+
+        .passage,
+        .passage:last-child {
+          display: grid;
+          margin-bottom: 0;
+          border: 1px solid var(--line);
+          border-bottom: 0;
+          border-radius: 0;
+        }
+
+        .passage:last-child {
+          border-bottom: 1px solid var(--line);
+          border-radius: 0 0 12px 12px;
+        }
+
+        .passage p {
+          padding: 14px 12px;
+          font-size: 0.84rem;
+        }
+
+        .passage p + p {
+          border-top: 0;
+          border-left: 1px solid var(--line);
+        }
+
+        .passage p + p::before {
+          content: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <p class="eyebrow">Japanese reading · English translation</p>
+        <h1>新年の散歩とタタミゼの家</h1>
+        <p class="subtitle">A New Year's Walk and a Tatamisé Home</p>
+      </header>
+
+      <section aria-label="Japanese text and English translation">
+        <div class="column-headings" aria-hidden="true">
+          <h2>日本語</h2>
+          <h2>English translation</h2>
+        </div>
+
+        <article class="passage">
+          <p>正月[しょうがつ]の朝、小学生[しょうがくせい]のケンタは、父親[ちちおや]と一緒[いっしょ]に初詣で[はつもうで]へ出[で]かけました。ケンタは作家[さっか]を目指す[めざす]先輩[せんぱい]に憧[あこが]れていて、いつか自分[じぶん]も立派[りっぱ]な本[ほん]を書[か]きたいと思[おも]っています。先輩[せんぱい]の性格[せいかく]はとても明るく[あかるく]、まるで太陽[たいよう]のようです。</p>
+          <p>On a New Year's morning, Kenta, a primary school student, went out for a hatsumōde (first shrine/temple visit of the year) with his father. Kenta admires an older senior (senpai) who aims to become a writer, and he hopes to write a wonderful book himself someday. His senpai's personality is very cheerful, just like the sun.</p>
+        </article>
+
+        <article class="passage">
+          <p>道[みち]を歩[ある]いていると、ケンタは道に迷う[みちにまよう]ところでした。なぜなら、人[ひと]がいっぱいで、どのように進[すす]めばいいか分[わ]からなくなったからです。どんなに急[いそ]いでいても、道[みち]が混[こ]んでいるときはちょうどいいタイミングで落ち着[おちつ]くことが大切[たいせつ]です。ケンタは先輩[せんぱい]から教[おそ]わった通[とお]り、周[まわ]りの様子[ようす]をよく見[み]て、看板[かんばん]の言葉[ことば]を読み取る[よみとる]ことにしました。</p>
+          <p>While walking along the road, Kenta almost lost his way. That was because it was crowded with people, and he didn't know how to proceed. No matter how much of a hurry you are in, it is important to stay calm at just the right moment when the road is congested. Following what his senpai taught him, Kenta looked closely at his surroundings and decided to read and understand the words on the signs.</p>
+        </article>
+
+        <article class="passage">
+          <p>やがて、湖[みずうみ]の近[ちか]くにある一戸建て[いっこだて]の家[いえ]に着[つ]きました。そこは、南太平洋[みなみたいへいよう]のトンガ王国[おうこく]やマダガスカルのバオバブの木[き]の話[はなし]が大好[だいす]きな旅行者[りょこうしゃ]（旅[たび]をする者[しゃ]）が住[す]む家[いえ]でした。その旅行者[りょこうしゃ]は、日本の日常生活[にちじょうせいかつ]を愛[あい]する「タタミゼ」の一人[ひとり]です。家[いえ]全体[ぜんたい]が清潔[せいけつ]で快適[かいてき]に作[つく]られていて、湿気を取る[しっけをとる]工夫[くふう]もされています。ワラやイグサで作[つく]られた畳[たたみ]は何枚も[なんまいも]敷いて[しいて]あり、まるで森[もり]の中[なか]で呼吸する[こきゅうする]ように心地[ここち]よい空気[くうき]が流[なが]れています。</p>
+          <p>Eventually, they arrived at a detached house near a lake. It was the home of a traveler who loved talking about the Kingdom of Tonga in the South Pacific and baobab trees in Madagascar. That traveler is a Tatamisé who loves everyday life in Japan. The whole house is built to be clean and comfortable, with thoughtful touches to remove moisture. Many tatami mats made of straw and mat rush are laid down, and pleasant air flows through as if breathing in the middle of a forest.</p>
+        </article>
+
+        <article class="passage">
+          <p>客間[きゃくま]や居間[いま]、それに仕事部屋[しごとべや]まで、部屋[へや]の良さ[よさ]を最大限[さいだいげん]に活[い]かすため、家具[かぐ]を動かし[うごかし]たり組み合わせたり[くみあわせたり]して、その場[ば]に合[あ]うように使い分ける[つかいわける]のがこの家[いえ]の流儀[りゅうぎ]です。床[ゆか]の上[うえ]には座布団[ざぶとん]が置[お]かれ、みんなが正座[せいざ]をして、丁寧[ていねい]におじぎをしました。</p>
+          <p>From the parlor and living room to the workroom, the house's style is to move and combine furniture so that they use each space selectively according to the situation, bringing out the best qualities of each room. Floor cushions were placed on the floor, and everyone sat in seiza and bowed politely.</p>
+        </article>
+
+        <article class="passage">
+          <p>「あのう、手伝っていただけないでしょうか。留守中[るすちゅう]に荷物[にもつ]をお預かりします[おあずかりします]。何とかお願いできないでしょうか[なんとかおねがいできないでしょうか]」と旅行者[りょこうしゃ]が言[い]うと、父親[ちちおや]は「うちでよければどうぞ」と笑顔[えがお]で答[こた]えました。荷物[にもつ]を運[はこ]び終[お]えると、旅行者[りょこうしゃ]は「お役に立ててよかったです[おやくにたててよかったです]」と感謝[かんしゃ]しました。</p>
+          <p>"Um, could you possibly help me? While I'm away, I'll take care of your things. Couldn't you please find some way to oblige me?" the traveler said, and Kenta's father smiled and replied, "If our house would be all right, then please come along." After finishing carrying the things, the traveler gave thanks, saying, "I'm glad I was able to help."</p>
+        </article>
+
+        <article class="passage">
+          <p>テーブルの上[うえ]には、おせち料理[おせちりょうり]が並[なら]んでいました。それは非常[ひじょう]に美[うつく]しく、新年[しんねん]の命[いのち]を祝[いわ]うごちそうでした。ケンタは、やまとことばの響[ひび]きや、村上春樹[むらかみはるき]の『ノルウェイの森』[『ノルウェイのもり』]の本文[ほんぶん]に名前をつける[なまえをつける]ような繊細[せんさい]な表現[ひょうげん]について考[かんが]えました。言葉[ことば]全体[ぜんたい]の雰囲気[ふんいき]を代表[だいひょう]する最も[もっとも]ふさわしい一語[いちご]を選[えら]ぶことは、それほど簡単[かんたん]ではありません。</p>
+          <p>On the table, osechi ryōri (traditional New Year food) was lined up. It was extremely beautiful—a feast celebrating new life. Kenta thought about the resonance of yamato kotoba (purely Japanese words) and delicate expressions like giving a name to the main text of Haruki Murakami's Norwegian Wood. Choosing the single word that most represents the feeling of a whole phrase isn't all that easy.</p>
+        </article>
+
+        <article class="passage">
+          <p>昼[ひる]を過ぎ[すぎ]た頃[ころ]、ケンタは新[あたら]しいセーターを着[き]てみました。それは彼[かれ]の雰囲気[ふんいき]にとても似合う[にあう]ものでしたが、自分[じぶん]の欠点[けってん]も忘[わす]れず、これからも一歩[いっぽ]ずつ成長[せいちょう]していきたいと思[おも]いました。</p>
+          <p>After noon had passed, Kenta tried on a new sweater. It suited him very well, yet without forgetting his own shortcomings, he felt he wanted to grow step by step from here on out.</p>
+        </article>
+      </section>
+      <footer class="home-action">
+        <a class="home-button" href="../index.html">Home</a>
+      </footer>
+    </main>
+  </body>
+</html>
