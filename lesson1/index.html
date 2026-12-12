@@ -139,11 +139,6 @@
         line-height: 2;
       }
 
-      .passage p:first-child strong {
-        color: var(--green);
-        font-weight: 700;
-      }
-
       .passage p + p {
         border-left: 1px solid var(--line);
         color: #bdc9c1;
@@ -251,70 +246,5 @@
         <a class="home-button" href="../index.html">Home</a>
       </footer>
     </main>
-    <script>
-      const furiganaPattern = /\[([^\[\]]+)\]/gu;
-      const kanjiPattern = /[\p{Script=Han}々]/u;
-      const kanaPattern = /[\p{Script=Hiragana}ー]/u;
-      const particles = new Set(["は", "を", "に", "が", "で", "へ", "と", "も", "の", "や"]);
-
-      for (const paragraph of document.querySelectorAll(".passage p:first-child")) {
-        const text = paragraph.textContent;
-        const parts = [];
-        const highlights = [];
-        let cursor = 0;
-
-        for (const match of text.matchAll(furiganaPattern)) {
-          let end = match.index;
-          while (end > 0 && "』」）".includes(text[end - 1])) {
-            end--;
-          }
-
-          while (end > 0 && kanaPattern.test(text[end - 1])) {
-            end--;
-          }
-
-          let start = end;
-          while (start > 0 && kanjiPattern.test(text[start - 1])) {
-            start--;
-          }
-          if (start === end) {
-            continue;
-          }
-
-          while (start > 0) {
-            let gapStart = start;
-            while (gapStart > 0 && kanaPattern.test(text[gapStart - 1])) {
-              gapStart--;
-            }
-            const gap = text.slice(gapStart, start);
-            if (!gap || gap.length > 1 || particles.has(gap)) {
-              break;
-            }
-
-            let previousStart = gapStart;
-            while (previousStart > 0 && kanjiPattern.test(text[previousStart - 1])) {
-              previousStart--;
-            }
-            if (previousStart === gapStart) {
-              break;
-            }
-            start = previousStart;
-          }
-
-          highlights.push({ start, end });
-        }
-
-        for (const highlight of highlights) {
-          parts.push(text.slice(cursor, highlight.start));
-          const word = document.createElement("strong");
-          word.textContent = text.slice(highlight.start, highlight.end);
-          parts.push(word);
-          cursor = highlight.end;
-        }
-
-        parts.push(text.slice(cursor));
-        paragraph.replaceChildren(...parts);
-      }
-    </script>
   </body>
 </html>
